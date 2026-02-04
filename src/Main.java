@@ -12,9 +12,9 @@ System.out.println("Значение переменной c с типом int р
 long d = 6897688859L;
 System.out.println("Значение переменной d с типом long равно " + d);
 float ee = 2.2f;
-System.out.println("Значение переменной ee с типом long равно " + ee);
+System.out.println("Значение переменной ee с типом float равно " + ee);
 double rr = 2.242342242;
-System.out.println("Значение переменной rr с типом long равно " + rr);
+System.out.println("Значение переменной rr с типом double равно " + rr);
         System.out.println("Задание 2");
         double n1 = 27.12;
         long n2 = 987678965549L;
